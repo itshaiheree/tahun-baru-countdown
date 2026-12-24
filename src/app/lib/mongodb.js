@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const MONGODB_URI = `mongodb://${process.env.IYAH}:${process.env.PASS}@${process.env.LINK}?authSource=admin`;
+const MONGODB_URI = `${process.env.URI}`;
 
 // Aktifkan debug untuk melihat query / connection
 mongoose.set("debug", true);
